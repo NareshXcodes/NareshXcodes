@@ -6,7 +6,7 @@ Backend Developer
 ------------------
 
 I am a B.Tech Student from Silicon University
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="100" align="right"/>
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="200" align="right"/>
 *   🌍  I'm based in India
 *   🖥️  See my portfolio at [Portfolio](https://nareshm.xyz)
 *   ✉️  You can contact me at [codes.xdev@gmail.com](mailto:codes.xdev@gmail.com)
@@ -18,11 +18,11 @@ I am a B.Tech Student from Silicon University
 ## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postman,prisma,postgresql,sqlite,supabase,aws,git,github,docker,githubactions" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgresql,sqlite,aws,github,githubactions,docker" alt="skills" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,py" alt="programming languages" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,html,tailwindcss,react,js" alt="programming languages" />
 </p>
 
 
